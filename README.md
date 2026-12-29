@@ -1,4 +1,4 @@
-> Staging snapshot: Third-party text, translation and font resources are not included. The project cannot be built or run as-is. Obtain the required assets separately under their applicable licenses before building or distributing.
+> Source snapshot: Third-party text, translation and font resources are not included. The project cannot be built or run as-is. Obtain the required assets separately under their applicable licenses before building or distributing.
 >
 # Quran Quiet Reader
 
@@ -30,3 +30,8 @@ The app saves bookmarks, preferences, full-screen mode, reading position and his
 ## Checks
 
 Run `python3 Tests/verify_text.py` to verify the corpus checksum, verse sequence, opening words, page index and verse alignment in both translations. Run Product → Test in Xcode to check bookmarking, navigation, translation switching, full-screen page restoration and preference persistence across app launches on the iPhone simulator.
+
+
+## License
+
+Original source is licensed under the MIT License (see LICENSE). The omitted third-party resources remain subject to their own licenses.
