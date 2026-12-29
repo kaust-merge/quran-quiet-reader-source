@@ -1,0 +1,484 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F2176C2ED336D3208B1727F /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = B210E91ED73CFE88A02D1750 /* Library.swift */; };
+		241386D32459F155588562D4 /* VerseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 195AAE3A9E4571E9178C9E58 /* VerseView.swift */; };
+		2E47253281D1DD14341C7B62 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = B3348E409B56A91C5D9B9EF7 /* OFL.txt */; };
+		3AEE86923C79F14553E9E0B6 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 42D02EFEAF418A9CB4355109 /* Foundation.framework */; };
+		537E7263E1053AF715511ED3 /* ReadingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCE92236F4CAE8ED9D9FD059 /* ReadingTests.swift */; };
+		5B0C953DF421CEC0D79F6423 /* quran.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7FEA0FF03F6D9109591D5704 /* quran.txt */; };
+		6C95B5D04C08B78228BB8C3D /* QuranApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88BF161A2A64DC08F43F1CE1 /* QuranApp.swift */; };
+		90337B2601B4510A4A5A3E78 /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7B4B2986CD21E2F53DB2BE1 /* Book.swift */; };
+		A1F86A4357ED968C5775A2FD /* index.json in Resources */ = {isa = PBXBuildFile; fileRef = F09D7595FB57968DBF46B987 /* index.json */; };
+		BF39421DD9C61E32AD63D46E /* Interface.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 3EE6A35478E9DC9BD1CA7635 /* Interface.xcstrings */; };
+		C5216DE7B93303986F961480 /* Saheeh.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8F47A7F097636871796BF84D /* Saheeh.txt */; };
+		C88970118202E0B1095F6494 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 64F0A1672BF222D1ECB0B1F5 /* Assets.xcassets */; };
+		D317CB2568C03E4544F6B6D2 /* Hamidullah.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7C0E65C012746ED576026BE9 /* Hamidullah.txt */; };
+		D513447FB8A833A9696285CA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DF3794D8BB58BA35D7367DE6 /* PrivacyInfo.xcprivacy */; };
+		D62574B7AF813B67837C17C9 /* AmiriQuran.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6F2C59B4CA74577ED7A1CDBE /* AmiriQuran.ttf */; };
+		FC657BD85446E2137B4F0F37 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 42D02EFEAF418A9CB4355109 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D6EBB657C13EBE6485DC9AFE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A20C22D75B05E7A38303FEAF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C5B20120196D636F00B91B34;
+			remoteInfo = Quran;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		14A15CFC536F06CB87972B09 /* ReadingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReadingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		195AAE3A9E4571E9178C9E58 /* VerseView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = VerseView.swift; path = Quran/VerseView.swift; sourceTree = "<group>"; };
+		3EE6A35478E9DC9BD1CA7635 /* Interface.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; name = Interface.xcstrings; path = Resources/Interface.xcstrings; sourceTree = "<group>"; };
+		42D02EFEAF418A9CB4355109 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		64F0A1672BF222D1ECB0B1F5 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Quran/Assets.xcassets; sourceTree = "<group>"; };
+		6F2C59B4CA74577ED7A1CDBE /* AmiriQuran.ttf */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file; name = AmiriQuran.ttf; path = Resources/AmiriQuran.ttf; sourceTree = "<group>"; };
+		7C0E65C012746ED576026BE9 /* Hamidullah.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = Hamidullah.txt; path = Resources/Hamidullah.txt; sourceTree = "<group>"; };
+		7FEA0FF03F6D9109591D5704 /* quran.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = quran.txt; path = Resources/quran.txt; sourceTree = "<group>"; };
+		88BF161A2A64DC08F43F1CE1 /* QuranApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = QuranApp.swift; path = Quran/QuranApp.swift; sourceTree = "<group>"; };
+		8F47A7F097636871796BF84D /* Saheeh.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = Saheeh.txt; path = Resources/Saheeh.txt; sourceTree = "<group>"; };
+		A8A814A5BFC34F592258F8E7 /* Quran.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Quran.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B210E91ED73CFE88A02D1750 /* Library.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Library.swift; path = Quran/Library.swift; sourceTree = "<group>"; };
+		B3348E409B56A91C5D9B9EF7 /* OFL.txt */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = OFL.txt; path = Resources/OFL.txt; sourceTree = "<group>"; };
+		B7B4B2986CD21E2F53DB2BE1 /* Book.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Book.swift; path = Quran/Book.swift; sourceTree = "<group>"; };
+		DF3794D8BB58BA35D7367DE6 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Quran/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F09D7595FB57968DBF46B987 /* index.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; name = index.json; path = Resources/index.json; sourceTree = "<group>"; };
+		FCE92236F4CAE8ED9D9FD059 /* ReadingTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReadingTests.swift; path = Tests/ReadingTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2A92156A12AC7EC27EE48724 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3AEE86923C79F14553E9E0B6 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		894FD67045BB7237A17C7A4B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FC657BD85446E2137B4F0F37 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		02BC2FAA17D9A52AB847DA38 = {
+			isa = PBXGroup;
+			children = (
+				7E5F9FDAEDACC657B461DA51 /* Products */,
+				493604C97C8F5642D2A0F62A /* Frameworks */,
+				B210E91ED73CFE88A02D1750 /* Library.swift */,
+				195AAE3A9E4571E9178C9E58 /* VerseView.swift */,
+				B7B4B2986CD21E2F53DB2BE1 /* Book.swift */,
+				88BF161A2A64DC08F43F1CE1 /* QuranApp.swift */,
+				64F0A1672BF222D1ECB0B1F5 /* Assets.xcassets */,
+				7FEA0FF03F6D9109591D5704 /* quran.txt */,
+				6F2C59B4CA74577ED7A1CDBE /* AmiriQuran.ttf */,
+				B3348E409B56A91C5D9B9EF7 /* OFL.txt */,
+				F09D7595FB57968DBF46B987 /* index.json */,
+				FCE92236F4CAE8ED9D9FD059 /* ReadingTests.swift */,
+				7C0E65C012746ED576026BE9 /* Hamidullah.txt */,
+				8F47A7F097636871796BF84D /* Saheeh.txt */,
+				DF3794D8BB58BA35D7367DE6 /* PrivacyInfo.xcprivacy */,
+				3EE6A35478E9DC9BD1CA7635 /* Interface.xcstrings */,
+			);
+			sourceTree = "<group>";
+		};
+		493604C97C8F5642D2A0F62A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E9D5B40CFD60BA6E9127D1A2 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7E5F9FDAEDACC657B461DA51 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A8A814A5BFC34F592258F8E7 /* Quran.app */,
+				14A15CFC536F06CB87972B09 /* ReadingTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E9D5B40CFD60BA6E9127D1A2 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				42D02EFEAF418A9CB4355109 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		960F99AA4A2ED4F4A70AB58B /* ReadingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC44A64872CDE2528ED2C0A5 /* Build configuration list for PBXNativeTarget "ReadingTests" */;
+			buildPhases = (
+				DE9A96893695E1B82AEF0D44 /* Sources */,
+				2A92156A12AC7EC27EE48724 /* Frameworks */,
+				3A779D663F61CAAB37299226 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C419F7178E173DDF7EFA2818 /* PBXTargetDependency */,
+			);
+			name = ReadingTests;
+			productName = ReadingTests;
+			productReference = 14A15CFC536F06CB87972B09 /* ReadingTests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		C5B20120196D636F00B91B34 /* Quran */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA767CF848C6DC1E7E375764 /* Build configuration list for PBXNativeTarget "Quran" */;
+			buildPhases = (
+				0F956D46EB505709625CF870 /* Sources */,
+				894FD67045BB7237A17C7A4B /* Frameworks */,
+				7CDA8631182AC4A8BB93D32E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Quran;
+			productName = Quran;
+			productReference = A8A814A5BFC34F592258F8E7 /* Quran.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A20C22D75B05E7A38303FEAF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					960F99AA4A2ED4F4A70AB58B = {
+						DevelopmentTeam = VGFLCU328J;
+						ProvisioningStyle = Automatic;
+					};
+					C5B20120196D636F00B91B34 = {
+						DevelopmentTeam = VGFLCU328J;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 32F05F411DF16CA402E28E50 /* Build configuration list for PBXProject "Quran" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ar,
+				fr,
+			);
+			mainGroup = 02BC2FAA17D9A52AB847DA38;
+			productRefGroup = 7E5F9FDAEDACC657B461DA51 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C5B20120196D636F00B91B34 /* Quran */,
+				960F99AA4A2ED4F4A70AB58B /* ReadingTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3A779D663F61CAAB37299226 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CDA8631182AC4A8BB93D32E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C88970118202E0B1095F6494 /* Assets.xcassets in Resources */,
+				5B0C953DF421CEC0D79F6423 /* quran.txt in Resources */,
+				D62574B7AF813B67837C17C9 /* AmiriQuran.ttf in Resources */,
+				2E47253281D1DD14341C7B62 /* OFL.txt in Resources */,
+				A1F86A4357ED968C5775A2FD /* index.json in Resources */,
+				D317CB2568C03E4544F6B6D2 /* Hamidullah.txt in Resources */,
+				C5216DE7B93303986F961480 /* Saheeh.txt in Resources */,
+				D513447FB8A833A9696285CA /* PrivacyInfo.xcprivacy in Resources */,
+				BF39421DD9C61E32AD63D46E /* Interface.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0F956D46EB505709625CF870 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F2176C2ED336D3208B1727F /* Library.swift in Sources */,
+				241386D32459F155588562D4 /* VerseView.swift in Sources */,
+				90337B2601B4510A4A5A3E78 /* Book.swift in Sources */,
+				6C95B5D04C08B78228BB8C3D /* QuranApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE9A96893695E1B82AEF0D44 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				537E7263E1053AF715511ED3 /* ReadingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C419F7178E173DDF7EFA2818 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Quran;
+			target = C5B20120196D636F00B91B34 /* Quran */;
+			targetProxy = D6EBB657C13EBE6485DC9AFE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		114EB4A258D3744AD2B642A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = VGFLCU328J;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aya.offlinequran.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Quran;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1C94AFC452164C3BD0C62162 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = VGFLCU328J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Quran/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aya.offlinequran;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		303BCC41D946BE18F691FAD2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		42FF2322A62C08C0A484C1A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = VGFLCU328J;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Quran/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aya.offlinequran;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		70E090603F800898E89ED56A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FEB41CBE3EA9462F09BCFFCD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = VGFLCU328J;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aya.offlinequran.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = Quran;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		32F05F411DF16CA402E28E50 /* Build configuration list for PBXProject "Quran" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70E090603F800898E89ED56A /* Debug */,
+				303BCC41D946BE18F691FAD2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC44A64872CDE2528ED2C0A5 /* Build configuration list for PBXNativeTarget "ReadingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				114EB4A258D3744AD2B642A7 /* Release */,
+				FEB41CBE3EA9462F09BCFFCD /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA767CF848C6DC1E7E375764 /* Build configuration list for PBXNativeTarget "Quran" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C94AFC452164C3BD0C62162 /* Release */,
+				42FF2322A62C08C0A484C1A8 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A20C22D75B05E7A38303FEAF /* Project object */;
+}
