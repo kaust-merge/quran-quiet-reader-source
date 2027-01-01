@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="344" viewBox="0 0 1440 344" role="img" aria-labelledby="title">
+  <title id="title">Quran Quiet Reader</title>
+  <defs>
+    <g id="star" fill="none" stroke="currentColor" stroke-width="1.4">
+      <rect x="-39" y="-39" width="78" height="78"/>
+      <rect x="-39" y="-39" width="78" height="78" transform="rotate(45)"/>
+      <path d="M0 -28 8 -8 28 0 8 8 0 28 -8 8 -28 0 -8 -8Z"/>
+      <circle r="6"/>
+    </g>
+    <pattern id="tiles" patternUnits="userSpaceOnUse" width="134" height="134" color="#557E92">
+      <use xlink:href="#star" x="67" y="67"/>
+      <path d="M0 12H12V0 M122 0V12H134 M0 122H12V134 M134 122H122V134 M12 12L28 28 M106 28L122 12 M12 122L28 106 M106 106L122 122" fill="none" stroke="#557E92" stroke-width="1.4"/>
+    </pattern>
+    <linearGradient id="paper">
+      <stop stop-color="#EADCC9" stop-opacity=".22"/>
+      <stop offset=".24" stop-color="#F8F1E7"/>
+      <stop offset=".76" stop-color="#F8F1E7"/>
+      <stop offset="1" stop-color="#EADCC9" stop-opacity=".22"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1440" height="344" rx="32"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1440" height="344" fill="#F6EDE0"/>
+    <rect width="1440" height="344" fill="url(#tiles)" opacity=".32"/>
+    <rect width="1440" height="344" fill="url(#paper)"/>
+    <g transform="translate(720 91)">
+      <path d="M-186 0H-83 M83 0H186" stroke="#B39261" stroke-width="2"/>
+      <path d="M-192 -6l6 6-6 6-6-6z M192 -6l6 6-6 6-6-6z" fill="#B39261"/>
+      <g fill="#207BB4">
+        <rect x="-43" y="-43" width="86" height="86" rx="8"/>
+        <rect x="-43" y="-43" width="86" height="86" rx="8" transform="rotate(45)"/>
+      </g>
+      <path d="M-32 -23L-15 -20 -2 -14V24L-15 18 -32 15Z M32 -23L15 -20 2 -14V24L15 18 32 15Z" fill="#FFF9EF"/>
+      <path d="M8 -16L17 -20V2L12 -2 8 3Z" fill="#6EB9EB"/>
+    </g>
+    <text x="720" y="235" font-family="Georgia, 'Times New Roman', serif" font-size="100" text-anchor="middle" fill="#19394C">Quran Quiet Reader</text>
+    <text x="720" y="299" font-family="Helvetica, Arial, sans-serif" font-size="24" letter-spacing="5" text-anchor="middle" fill="#24658A">OFFLINE  ·  FREE  ·  AD-FREE</text>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+# Preserve the exact bytes used by the local corpus checksums.
+Resources/quran.txt -text
+Resources/Hamidullah.txt -text
+Resources/Saheeh.txt -text
